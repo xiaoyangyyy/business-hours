@@ -1,0 +1,397 @@
+{
+  "observed_date": "2026-12-24",
+  "stores": 3233326,
+  "stores_parsed": 3205232,
+  "stores_with_city": 3129659,
+  "cities": 52567,
+  "cities_ranked": 4365,
+  "countries": 244,
+  "sources": {
+    "openstreetmap": 2048872,
+    "alltheplaces": 1184454
+  },
+  "business_types": {
+    "Bank": 234539,
+    "Restaurant": 848777,
+    "Supermarket": 325115,
+    "Cafe": 221214,
+    "Gym": 59642,
+    "Government": 91335,
+    "Hospital": 125089,
+    "Pharmacy": 272503,
+    "ShoppingMall": 41318,
+    "Convenience": 300848,
+    "Fuel": 282174,
+    "Library": 31773,
+    "PostOffice": 248427,
+    "Hairdresser": 150572
+  },
+  "earliest_monday_open": [
+    {
+      "country": "Poland",
+      "city": "Suwałki",
+      "stores": 285,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Przeworsk",
+      "stores": 233,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Ostróda",
+      "stores": 259,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Działdowo",
+      "stores": 234,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Lębork",
+      "stores": 252,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Malbork",
+      "stores": 235,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Ujeścisko-Łostowice",
+      "stores": 243,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Grudziądz",
+      "stores": 352,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Chełmża",
+      "stores": 202,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Chojnice",
+      "stores": 428,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Nakło nad Notecią",
+      "stores": 265,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Świdwin",
+      "stores": 261,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Stargard",
+      "stores": 270,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Drzetowo-Grabowo",
+      "stores": 309,
+      "median_wake": "06:00"
+    },
+    {
+      "country": "Poland",
+      "city": "Siedlce",
+      "stores": 235,
+      "median_wake": "06:00"
+    }
+  ],
+  "latest_monday_close": [
+    {
+      "country": "Japan",
+      "city": "Nago",
+      "stores": 232,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "United States",
+      "city": "Riverdale",
+      "stores": 244,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "United States",
+      "city": "Hamtramck",
+      "stores": 216,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "United States",
+      "city": "Dearborn",
+      "stores": 257,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "Japan",
+      "city": "Daitō",
+      "stores": 358,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "Japan",
+      "city": "Okinawa",
+      "stores": 255,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "United States",
+      "city": "Aldine",
+      "stores": 891,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "United States",
+      "city": "Sunrise Manor",
+      "stores": 230,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "Egypt",
+      "city": "Hurghada",
+      "stores": 246,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "United States",
+      "city": "Waipahu",
+      "stores": 304,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "Saudi Arabia",
+      "city": "Riyadh",
+      "stores": 569,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "Saudi Arabia",
+      "city": "Jeddah",
+      "stores": 685,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "Philippines",
+      "city": "Las Piñas",
+      "stores": 209,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "Saudi Arabia",
+      "city": "‘Irqah",
+      "stores": 201,
+      "median_monday_close": "24:00"
+    },
+    {
+      "country": "Taiwan",
+      "city": "Neili",
+      "stores": 1430,
+      "median_monday_close": "24:00"
+    }
+  ],
+  "sunday_quiet": [
+    {
+      "country": "Liberia",
+      "city": "Monrovia",
+      "stores": 257,
+      "sunday_closed_share": 0.8287937743190662
+    },
+    {
+      "country": "Liberia",
+      "city": "Ganta",
+      "stores": 790,
+      "sunday_closed_share": 0.810126582278481
+    },
+    {
+      "country": "France",
+      "city": "Argentan",
+      "stores": 350,
+      "sunday_closed_share": 0.8028571428571428
+    },
+    {
+      "country": "France",
+      "city": "Vitry-le-François",
+      "stores": 230,
+      "sunday_closed_share": 0.8
+    },
+    {
+      "country": "France",
+      "city": "Saint-Avold",
+      "stores": 340,
+      "sunday_closed_share": 0.8
+    },
+    {
+      "country": "France",
+      "city": "Chaumont",
+      "stores": 653,
+      "sunday_closed_share": 0.7871362940275651
+    },
+    {
+      "country": "France",
+      "city": "Verdun",
+      "stores": 441,
+      "sunday_closed_share": 0.7845804988662132
+    },
+    {
+      "country": "France",
+      "city": "Vesoul",
+      "stores": 773,
+      "sunday_closed_share": 0.7839586028460543
+    },
+    {
+      "country": "France",
+      "city": "Laon",
+      "stores": 472,
+      "sunday_closed_share": 0.777542372881356
+    },
+    {
+      "country": "France",
+      "city": "Bar-le-Duc",
+      "stores": 413,
+      "sunday_closed_share": 0.7699757869249395
+    },
+    {
+      "country": "France",
+      "city": "Vendôme",
+      "stores": 388,
+      "sunday_closed_share": 0.7680412371134021
+    },
+    {
+      "country": "Liberia",
+      "city": "Gbarnga",
+      "stores": 637,
+      "sunday_closed_share": 0.7613814756671899
+    },
+    {
+      "country": "France",
+      "city": "Auch",
+      "stores": 591,
+      "sunday_closed_share": 0.7563451776649747
+    },
+    {
+      "country": "Ghana",
+      "city": "Accra",
+      "stores": 401,
+      "sunday_closed_share": 0.7556109725685786
+    },
+    {
+      "country": "France",
+      "city": "Lunéville",
+      "stores": 495,
+      "sunday_closed_share": 0.7555555555555555
+    }
+  ],
+  "open_3am_basic": [
+    {
+      "country": "United States",
+      "city": "Hamtramck",
+      "basic_stores": 115.0,
+      "basic_open_3am_share": 0.9043478260869565
+    },
+    {
+      "country": "United States",
+      "city": "Aldine",
+      "basic_stores": 437.0,
+      "basic_open_3am_share": 0.8901601830663616
+    },
+    {
+      "country": "United States",
+      "city": "Dearborn",
+      "basic_stores": 126.0,
+      "basic_open_3am_share": 0.8412698412698413
+    },
+    {
+      "country": "United States",
+      "city": "Sunrise Manor",
+      "basic_stores": 95.0,
+      "basic_open_3am_share": 0.8315789473684211
+    },
+    {
+      "country": "India",
+      "city": "Lucknow",
+      "basic_stores": 67.0,
+      "basic_open_3am_share": 0.8208955223880597
+    },
+    {
+      "country": "United States",
+      "city": "South Houston",
+      "basic_stores": 96.0,
+      "basic_open_3am_share": 0.8125
+    },
+    {
+      "country": "Thailand",
+      "city": "Pattaya",
+      "basic_stores": 225.0,
+      "basic_open_3am_share": 0.8044444444444444
+    },
+    {
+      "country": "United States",
+      "city": "Las Vegas",
+      "basic_stores": 190.0,
+      "basic_open_3am_share": 0.8
+    },
+    {
+      "country": "South Korea",
+      "city": "Bucheon-si",
+      "basic_stores": 165.0,
+      "basic_open_3am_share": 0.7818181818181819
+    },
+    {
+      "country": "United States",
+      "city": "Spring Valley",
+      "basic_stores": 238.0,
+      "basic_open_3am_share": 0.773109243697479
+    },
+    {
+      "country": "Taiwan",
+      "city": "Neili",
+      "basic_stores": 1046.0,
+      "basic_open_3am_share": 0.7724665391969407
+    },
+    {
+      "country": "United States",
+      "city": "Paradise",
+      "basic_stores": 175.0,
+      "basic_open_3am_share": 0.7714285714285715
+    },
+    {
+      "country": "Taiwan",
+      "city": "Bade",
+      "basic_stores": 293.0,
+      "basic_open_3am_share": 0.7713310580204779
+    },
+    {
+      "country": "Taiwan",
+      "city": "Donggang",
+      "basic_stores": 161.0,
+      "basic_open_3am_share": 0.7701863354037267
+    },
+    {
+      "country": "Taiwan",
+      "city": "Buzi",
+      "basic_stores": 434.0,
+      "basic_open_3am_share": 0.7695852534562212
+    }
+  ]
+}
