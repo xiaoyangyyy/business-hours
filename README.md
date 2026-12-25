@@ -2,7 +2,7 @@
 
 每一行是一家带营业时间的门店或公共服务点。时间来自公开数据里已经写好的 `opening_hours`，再拆成周一到周日的开门、关门、周营业小时和是否跨夜。
 
-全表在 `E:\business-hours-data\stores.parquet`，共 3,233,326 行，覆盖 244 个国家或地区。其中 3,205,232 行成功解析出周营业时间。城市汇总在 `E:\business-hours-data\cities.parquet` 和本目录 `data/cities.csv`，共 52,567 个城市点。仓库里另有 2,000 行门店样例 `data/stores_sample.csv`。原先缺国家的 70,448 行里，有 63,514 行按坐标落到 Natural Earth 国界，国家名再统一成 GeoNames 写法。仍缺国家的有 6,934 行。
+门店全表共 3,233,326 行，覆盖 244 个国家或地区。其中 3,205,232 行成功解析出周营业时间。城市汇总共 52,567 个城市点。仓库里有 `data/cities.parquet`、`data/cities.csv` 和 2,000 行门店样例 `data/stores_sample.csv`。门店全表 `stores.parquet` 超过 GitHub 单文件 100 MB 限制，放在 [Release 2026-12-24](https://github.com/xiaoyangyyy/business-hours/releases/tag/2026-12-24)。原先缺国家的 70,448 行里，有 63,514 行按坐标落到 Natural Earth 国界，国家名再统一成 GeoNames 写法。仍缺国家的有 6,934 行。
 
 观察日记为 2026-12-24。品牌官网时间取 All The Places 2026-12-05 那一周的公开包，这一周在圣诞档期之前，用来代表常规周营业时间。OpenStreetMap 取 Layercake 当日 POI 表。
 
@@ -67,7 +67,7 @@ python extract.py
 python build.py
 ```
 
-原始包和全表写在 `E:\business-hours-data`。下载支持断点续传。
+原始包和本地全表写在 `E:\business-hours-data`。下载支持断点续传。公开下载用上面的 Release。
 
 ## 许可
 
